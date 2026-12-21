@@ -3,19 +3,16 @@
 This project is developed and maintained as part of the
 Renzy Infrastructure Suite.
 
-## Maintainer
+## Maintainers
 
 | Name | Role | GitHub |
 | :--- | :--- | :--- |
 | Rentsu | Project Founder & Maintainer | [@Rentsu](https://github.com/Rentsu) |
+| ajgiou | Core Author & Maintainer | [@ajgiou](https://github.com/ajgiou) |
+| gvybzy | Core Author & Maintainer | [@gvybzy](https://github.com/gvybzy) |
+| ervs11 | Core Author & Maintainer | [@ervs11](https://github.com/ervs11) |
 
 ## Contributors
-
-| Name | GitHub |
-| :--- | :--- |
-| ajgiou | [@ajgiou](https://github.com/ajgiou) |
-| gvybzy | [@gvybzy](https://github.com/gvybzy) |
-| ervs11 | [@ervs11](https://github.com/ervs11) |
 
 We appreciate everyone who contributes to this project
 through code, documentation, testing, bug reports,
