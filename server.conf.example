@@ -1,0 +1,16 @@
+# Paths are resolved relative to the process working directory.
+port=6380
+workers=16
+max_entries=1024
+max_payload_mb=16
+policy=lru
+# 0 means save only on orderly shutdown.
+snapshot_interval=30
+# Leave blank to disable snapshots.
+snapshot=
+# Optional private token file (0600 or stricter).
+token_file=
+
+# Optional full-image redo journal (requires snapshot path).
+wal=false
+wal_max_mb=64

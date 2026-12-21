@@ -1,0 +1,12 @@
+build/
+*.o
+*.a
+*.so
+__pycache__/
+*.rzc
+*.rzc.lock
+*.rzc.tmp.*
+server.conf
+token
+*.rzc.wal
+*.rzc.wal.tmp.*
